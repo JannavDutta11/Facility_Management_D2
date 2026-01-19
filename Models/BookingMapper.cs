@@ -9,7 +9,7 @@
                 BookingId = booking.BookingId,
                 ResourceId = booking.ResourceId,
 
-                n
+                
                 Status = booking.Status.ToString(),
 
                 StartTime = booking.StartTime,
